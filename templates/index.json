@@ -1,0 +1,254 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "slideshow": {
+      "type": "slideshow",
+      "blocks": {
+        "image_dDjEhE": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/1773917830_phpdknma3b156jv668jy4U.png",
+            "text_position": "middle_center",
+            "subheading": "",
+            "title": "",
+            "button_1_text": "",
+            "button_1_link": "",
+            "button_2_text": "",
+            "button_2_link": "",
+            "text_color": "#ffffff",
+            "button_background": "#ffffff",
+            "button_text_color": "#000000",
+            "overlay_color": "#000000",
+            "overlay_opacity": 30
+          }
+        },
+        "slide-1": {
+          "type": "image",
+          "disabled": true,
+          "settings": {
+            "text_position": "middle_center",
+            "subheading": "",
+            "title": "",
+            "button_1_text": "",
+            "button_1_link": "",
+            "button_2_text": "",
+            "button_2_link": "",
+            "text_color": "#ffffff",
+            "button_background": "#ffffff",
+            "button_text_color": "#000000",
+            "overlay_color": "#000000",
+            "overlay_opacity": 30
+          }
+        }
+      },
+      "block_order": [
+        "image_dDjEhE",
+        "slide-1"
+      ],
+      "settings": {
+        "section_height": "auto",
+        "transition_type": "sweep",
+        "show_initial_transition": false,
+        "autoplay": true,
+        "cycle_speed": 5,
+        "background": "rgba(0,0,0,0)"
+      }
+    },
+    "featured_collections_nDziVD": {
+      "type": "featured-collections",
+      "blocks": {
+        "collection_YffVdc": {
+          "type": "collection",
+          "settings": {
+            "collection": "all",
+            "label": "",
+            "button_text": "",
+            "button_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_YffVdc"
+      ],
+      "name": "Featured collections",
+      "settings": {
+        "subheading": "Your title",
+        "title": "",
+        "content": "",
+        "products_count": 8,
+        "products_per_row": 4,
+        "stack_products": true,
+        "show_cta": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "blocks_bMFPJ3": {
+      "type": "_blocks",
+      "blocks": {
+        "ai_gen_block_adef03d_gUiEjT": {
+          "type": "ai_gen_block_adef03d",
+          "settings": {
+            "text_1": "Delivery All Over Lebanon",
+            "text_2": "Mexa",
+            "text_3": "Delivery All Over Lebanon",
+            "text_4": "Mexa",
+            "show_icon": false,
+            "icon_type": "star",
+            "icon_size": 20,
+            "icon_color": "#0c1b54",
+            "icon_text_spacing": 8,
+            "text_size": 16,
+            "text_weight": "500",
+            "text_transform": "none",
+            "text_color": "#ffffff",
+            "speed": 30,
+            "pause_on_hover": true,
+            "item_spacing": 60,
+            "padding_vertical": 20,
+            "desktop_width_percent": 100,
+            "background_color": "#493322"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "ai_gen_block_adef03d_gUiEjT"
+      ],
+      "name": "Marquee",
+      "settings": {}
+    },
+    "17721123692ddca8e9": {
+      "type": "_blocks",
+      "settings": {}
+    },
+    "rich_text_8iDkdx": {
+      "type": "rich-text",
+      "name": "Rich text",
+      "settings": {
+        "subheading": "",
+        "title": "About Mexa",
+        "content": "<p>We’re here to make everyday life simpler, faster, and less stressful.</p><p>Our mission is to bring you practical, reliable products that solve real problems when you need it most. Whether you're at home, on the road, or on the go, we focus on solutions that save time, reduce hassle, and give you peace of mind.</p><p>We believe the best products aren’t just useful — they’re dependable when it matters.</p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "blocks_76fHbq": {
+      "type": "_blocks",
+      "blocks": {
+        "ai_gen_block_adef03d_9z8MYc": {
+          "type": "ai_gen_block_adef03d",
+          "settings": {
+            "text_1": "Simple tools. Real solutions.",
+            "text_2": "Simple tools. Real solutions.",
+            "text_3": "Simple tools. Real solutions.",
+            "text_4": "Simple tools. Real solutions.",
+            "show_icon": false,
+            "icon_type": "star",
+            "icon_size": 20,
+            "icon_color": "#0c1b54",
+            "icon_text_spacing": 8,
+            "text_size": 16,
+            "text_weight": "500",
+            "text_transform": "none",
+            "text_color": "#ffffff",
+            "speed": 30,
+            "pause_on_hover": true,
+            "item_spacing": 60,
+            "padding_vertical": 20,
+            "desktop_width_percent": 100,
+            "background_color": "#493322"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "ai_gen_block_adef03d_9z8MYc"
+      ],
+      "name": "Marquee",
+      "settings": {}
+    },
+    "faq_pALYk8": {
+      "type": "faq",
+      "blocks": {
+        "category_VFMhE7": {
+          "type": "category",
+          "disabled": true,
+          "settings": {
+            "title": "Shipping"
+          }
+        },
+        "question_7eC8nD": {
+          "type": "question",
+          "settings": {
+            "title": "How long does shipping take?",
+            "answer": "<p>Shipping times typically range between 5–7 business days depending on your location. </p>"
+          }
+        },
+        "question_VmxUz8": {
+          "type": "question",
+          "settings": {
+            "title": "How can I contact customer support?",
+            "answer": "<p>You can reach our support team via Whatsapp , and we’ll get back to you within 24 hours.<br/></p>"
+          }
+        },
+        "question_EhJHtG": {
+          "type": "question",
+          "settings": {
+            "title": "Are your products high quality?",
+            "answer": "<p>We carefully select our products to ensure they meet our standards for reliability, functionality, and value.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "category_VFMhE7",
+        "question_7eC8nD",
+        "question_VmxUz8",
+        "question_EhJHtG"
+      ],
+      "name": "FAQ",
+      "settings": {
+        "show_navigation": false,
+        "title": "FAQ",
+        "content": "",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "shop-the-look": {
+      "type": "shop-the-look",
+      "settings": {
+        "reveal_on_scroll": true,
+        "label": "Shop the looks"
+      }
+    }
+  },
+  "order": [
+    "slideshow",
+    "featured_collections_nDziVD",
+    "blocks_bMFPJ3",
+    "17721123692ddca8e9",
+    "rich_text_8iDkdx",
+    "blocks_76fHbq",
+    "faq_pALYk8",
+    "shop-the-look"
+  ]
+}
